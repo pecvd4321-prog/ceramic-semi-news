@@ -1,88 +1,207 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T12:00:00+08:00",
-  "updatedAtDisplay": "2026-12-27 12:00 (UTC+8)",
+  "updatedAt": "2026-12-27T19:21:59.072783+08:00",
+  "updatedAtDisplay": "2026-12-27 19:21 (UTC+8)",
   "scheduleNote": "每日台灣時間 12:00 自動更新",
-  "totalCount": 4,
-  "newAddedCount": 4,
+  "totalCount": 11,
+  "newAddedCount": 45,
   "items": [
     {
-      "id": "demo-paper-si3n4-amb",
+      "id": "d08c33fb1548871d",
       "sourceType": "paper",
       "originalLanguage": "en",
-      "translatedTitle": "應用於高功率 SiC 模組之活性金屬釬焊（AMB）氮化矽（Si3N4）陶瓷基板熱循環可靠度研究",
-      "originalTitle": "Thermal Cycling Reliability of Active Metal Brazed (AMB) Si3N4 Ceramic Substrates for High-Power SiC Modules",
-      "translatedSummary": "本研究探討高導熱氮化矽（Si3N4）陶瓷基板經活性金屬釬焊（AMB）製程與厚銅層結合後，在 -55°C 至 200°C 嚴苛熱衝擊循環下的介面微結構演變與裂紋擴展抑制機制，為車用 SiC 功率模組提供更高壽命的封裝設計依據。（此為初始範例資料，啟用 GitHub Actions 後每日 12:00 自動換成最新論文）",
-      "originalSummary": "This study investigates the interfacial microstructure evolution and crack propagation suppression mechanism of high thermal conductivity Si3N4 ceramic substrates joined with thick copper via active metal brazing (AMB) under harsh thermal shock cycling from -55°C to 200°C for automotive SiC power modules.",
-      "sourceName": "Journal of the European Ceramic Society",
-      "url": "https://doi.org/10.1016/j.jeurceramsoc.2024.01.001",
-      "doi": "10.1016/j.jeurceramsoc.2024.01.001",
-      "doiUrl": "https://doi.org/10.1016/j.jeurceramsoc.2024.01.001",
-      "publishedAt": "2026-12-27T11:30:00+08:00",
-      "fetchedAt": "2026-12-27T12:00:00+08:00",
+      "translatedTitle": "透過奈秒脈衝等離子噴塗低溫、精確製造 TiOx 陶瓷層，以增強直接鍵結銅封裝的絕緣可靠性",
+      "originalTitle": "Low-temperature, precise fabrication of TiOx ceramic layers via nanosecond-pulse plasma spraying for enhanced insulation reliability in direct-bonded copper encapsulation",
+      "translatedSummary": "此篇論文未提供公開摘要，請點擊下方 DOI 連結查看完整論文內容。",
+      "originalSummary": "",
+      "sourceName": "Journal of Materials Science & Technology",
+      "url": "https://doi.org/10.1016/j.jmst.2026.11.082",
+      "doi": "10.1016/j.jmst.2026.11.082",
+      "doiUrl": "https://doi.org/10.1016/j.jmst.2026.11.082",
+      "publishedAt": "2027-09-01T12:00:00+08:00",
+      "fetchedAt": "2026-12-27T19:21:59.072783+08:00",
       "tags": [
-        "Si3N4 氮化矽",
-        "AMB / DBC / DPC",
-        "SiC / 功率半導體"
+        "陶瓷基板技術"
       ]
     },
     {
-      "id": "demo-news-ja-aln",
+      "id": "47be999d6430f9bb",
+      "sourceType": "paper",
+      "originalLanguage": "en",
+      "translatedTitle": "用於連續被動輻射冷卻的輕質隔熱二氧化矽陶瓷",
+      "originalTitle": "A lightweight and thermally insulating silica ceramic for continuous passive radiative cooling",
+      "translatedSummary": "此篇論文未提供公開摘要，請點擊下方 DOI 連結查看完整論文內容。",
+      "originalSummary": "",
+      "sourceName": "Journal of Materials Science & Technology",
+      "url": "https://doi.org/10.1016/j.jmst.2026.11.057",
+      "doi": "10.1016/j.jmst.2026.11.057",
+      "doiUrl": "https://doi.org/10.1016/j.jmst.2026.11.057",
+      "publishedAt": "2027-08-01T12:00:00+08:00",
+      "fetchedAt": "2026-12-27T19:21:59.072783+08:00",
+      "tags": [
+        "陶瓷基板技術"
+      ]
+    },
+    {
+      "id": "d5f882ad034daa73",
+      "sourceType": "paper",
+      "originalLanguage": "en",
+      "translatedTitle": "透過各向異性濕蝕刻在氮化矽上製造懸浮 3-D Transmon 量子位",
+      "originalTitle": "Fabrication of a Suspended 3-D Transmon Qubit on Silicon Nitride via Anisotropic Wet Etching",
+      "translatedSummary": "此篇論文未提供公開摘要，請點擊下方 DOI 連結查看完整論文內容。",
+      "originalSummary": "",
+      "sourceName": "IEEE Transactions on Applied Superconductivity",
+      "url": "https://doi.org/10.1109/tasc.2026.3758509",
+      "doi": "10.1109/tasc.2026.3758509",
+      "doiUrl": "https://doi.org/10.1109/tasc.2026.3758509",
+      "publishedAt": "2027-08-01T12:00:00+08:00",
+      "fetchedAt": "2026-12-27T19:21:59.072783+08:00",
+      "tags": [
+        "Si3N4 氮化矽"
+      ]
+    },
+    {
+      "id": "1c80734e9586c1a6",
       "sourceType": "news",
       "originalLanguage": "ja",
-      "translatedTitle": "日本廠商擴充高散熱氮化鋁（AlN）陶瓷基板產能，因應 AI 伺服器與功率半導體需求",
-      "originalTitle": "パワー半導体・AIサーバー向け高放熱窒化アルミニウム（AlN）セラミック基板の生産能力を増強",
-      "translatedSummary": "隨著次世代功率半導體與 AI 資料中心散熱需求快速攀升，日本陶瓷大廠宣布擴大高熱導率氮化鋁（AlN）基板與直接覆銅（DBC）產品線投資，強化先進半導體封裝材料供應鏈。（此為初始範例資料，啟用 GitHub Actions 後每日 12:00 自動更新）",
-      "originalSummary": "次世代パワー半導体やAIデータセンター向けの放熱需要拡大を受け、国内セラミックスメーカーが高熱伝導率の窒化アルミニウム（AlN）基板およびDBC製品の生産能力増強を発表しました。",
-      "sourceName": "Nikkei xTECH（範例）",
-      "url": "https://xtech.nikkei.com/",
+      "translatedTitle": "日本靜電吸盤市場—AI半導體、先進蝕刻製程和高純度陶瓷技術為下一代晶圓製造帶來成長機會",
+      "originalTitle": "日本の静電チャック市場 ― AI半導体、先端エッチングプロセス、高純度セラミックス技術が切り拓く次世代ウェハー製造の成長機会",
+      "translatedSummary": "請點擊下方原文連結閱讀完整報導內容。",
+      "originalSummary": "",
+      "sourceName": "ライブドアニュース",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5LblBEa3pIdlVZenlPT1dieW9XdUh5WU5MN2d0MEYxeUh0UWtlcFZlM1dIelhGS2hzbUZZZ3hyUW52LUtSVmRLTFJsS3gzaUZqd2doeWtYVDItRmEybjl5ZHlIZw?oc=5",
       "doi": null,
       "doiUrl": null,
-      "publishedAt": "2026-12-27T10:15:00+08:00",
-      "fetchedAt": "2026-12-27T12:00:00+08:00",
+      "publishedAt": "2026-12-25T16:30:00+08:00",
+      "fetchedAt": "2026-12-27T19:21:59.072783+08:00",
       "tags": [
-        "AlN 氮化鋁",
-        "AMB / DBC / DPC",
-        "先進封裝 / 散熱"
-      ]
-    },
-    {
-      "id": "demo-paper-aln-esc",
-      "sourceType": "paper",
-      "originalLanguage": "en",
-      "translatedTitle": "半導體電漿蝕刻製程用氮化鋁（AlN）靜電吸盤（ESC）之體積電阻率調控與介電特性",
-      "originalTitle": "Volume Resistivity Control and Dielectric Properties of Aluminum Nitride (AlN) Electrostatic Chucks for Semiconductor Plasma Etching",
-      "translatedSummary": "針對先進製程晶圓夾持所需的約翰生-拉貝克型氮化鋁（AlN）靜電吸盤（ESC），研究透過微量稀土摻雜精準控制常溫至高溫區的體積電阻率，提升晶圓吸附均勻性與抗電漿腐蝕壽命。（此為初始範例資料，啟用 GitHub Actions 後每日 12:00 自動換成最新論文）",
-      "originalSummary": "For Johnsen-Rahbek type aluminum nitride (AlN) electrostatic chucks (ESC) used in advanced wafer clamping, this paper controls volume resistivity from room to elevated temperatures via trace rare-earth doping to improve clamping uniformity and plasma erosion resistance.",
-      "sourceName": "Ceramics International",
-      "url": "https://doi.org/10.1016/j.ceramint.2024.01.001",
-      "doi": "10.1016/j.ceramint.2024.01.001",
-      "doiUrl": "https://doi.org/10.1016/j.ceramint.2024.01.001",
-      "publishedAt": "2026-12-26T16:40:00+08:00",
-      "fetchedAt": "2026-12-27T12:00:00+08:00",
-      "tags": [
-        "AlN 氮化鋁",
         "製程陶瓷 / ESC"
       ]
     },
     {
-      "id": "demo-news-zh-ceramic",
+      "id": "5f91876a78de0468",
       "sourceType": "news",
       "originalLanguage": "zh-TW",
-      "translatedTitle": "電動車 800V 平台帶動 SiC 模組升級，氮化矽 AMB 陶瓷基板滲透率持續攀升",
-      "originalTitle": "電動車 800V 平台帶動 SiC 模組升級，氮化矽 AMB 陶瓷基板滲透率持續攀升",
-      "translatedSummary": "業界指出，800V 高壓架構對功率模組的抗熱疲勞與機械強度要求大幅提高，使具備高抗彎強度與優異散熱表現的氮化矽（Si3N4）AMB 陶瓷基板成為車規主驅逆變器主流方案。（此為初始範例資料，啟用 GitHub Actions 後每日 12:00 自動更新）",
-      "originalSummary": "業界指出，800V 高壓架構對功率模組的抗熱疲勞與機械強度要求大幅提高，使具備高抗彎強度與優異散熱表現的氮化矽（Si3N4）AMB 陶瓷基板成為車規主驅逆變器主流方案。",
-      "sourceName": "半導體產業動態（範例）",
-      "url": "https://news.google.com/",
+      "translatedTitle": "AI 封裝載板路線現分歧！欣興探索玻璃基板、景碩轉攻氮化鋁陶瓷",
+      "originalTitle": "AI 封裝載板路線現分歧！欣興探索玻璃基板、景碩轉攻氮化鋁陶瓷",
+      "translatedSummary": "請點擊下方原文連結閱讀完整報導內容。",
+      "originalSummary": "",
+      "sourceName": "鏈新聞 ABMedia",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5MaW1xb0lGclk4WXFVdWNiZlRheEJRV2pkR3NXSHkzMjI1eVpoWVpvdnJibGl3cmI2ZWlSdjl0VC1hQ1VSU3daLVZ1N2NKd3hSQWRpSl8wNzZscm10MHFNS3JGWGx2Wi1BOENuSUlyWjIyR0RHMDVN?oc=5",
       "doi": null,
       "doiUrl": null,
-      "publishedAt": "2026-12-26T09:00:00+08:00",
-      "fetchedAt": "2026-12-27T12:00:00+08:00",
+      "publishedAt": "2026-12-15T16:00:00+08:00",
+      "fetchedAt": "2026-12-27T19:21:59.072783+08:00",
       "tags": [
-        "Si3N4 氮化矽",
-        "AMB / DBC / DPC",
-        "SiC / 功率半導體"
+        "AlN 氮化鋁"
+      ]
+    },
+    {
+      "id": "c9756c4f86b22167",
+      "sourceType": "news",
+      "originalLanguage": "zh-TW",
+      "translatedTitle": "九豪：提升非電阻基板產值 開發CPO用氮化鋁基板",
+      "originalTitle": "九豪：提升非電阻基板產值 開發CPO用氮化鋁基板",
+      "translatedSummary": "請點擊下方原文連結閱讀完整報導內容。",
+      "originalSummary": "",
+      "sourceName": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LSF9OR21hZEpSdkstZXB3b1hEQWVNUjhabVpKZDFwVlBRNTVrZF9vWVA3SDZLYXNPN0QtdHh1TEJtbFpyZzhNY2ZyYUlJRk9XRDNiNnV0VlR6UdIBX0FVX3lxTE94SjlSb2ZWVEF4emkzMkJzYmFoejAzaEs0Um9Hb2h5OVRTMmNkWkplUExqczU0T2Noc1Fvc0NZR1ZjMTFpUU92MTRMblZ4SUxjbHlCWDVqcjRxZV9vREd3?oc=5",
+      "doi": null,
+      "doiUrl": null,
+      "publishedAt": "2026-12-14T17:12:34+08:00",
+      "fetchedAt": "2026-12-27T19:21:59.072783+08:00",
+      "tags": [
+        "AlN 氮化鋁"
+      ]
+    },
+    {
+      "id": "e93827e8f5e3770d",
+      "sourceType": "news",
+      "originalLanguage": "en",
+      "translatedTitle": "電子基板及封裝陶瓷",
+      "originalTitle": "Electronic substrate and package ceramics",
+      "translatedSummary": "請點擊下方原文連結閱讀完整報導內容。",
+      "originalSummary": "",
+      "sourceName": "Britannica",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqM0dBN3VvS0RwbllnbkRXdnhQM1MtMEczdGtXenBDRVVrV1FxZTZfSndIeWIyeFE4V2RNVFFhWS1KLXdTRmtEdWlXOFdvXzZwS0NnNFBENjhRNWlKN3dRZWcwanhUUGNQMnNWYXRNTUt4Sm5sa2c?oc=5",
+      "doi": null,
+      "doiUrl": null,
+      "publishedAt": "2026-12-08T16:00:00+08:00",
+      "fetchedAt": "2026-12-27T19:21:59.072783+08:00",
+      "tags": [
+        "陶瓷基板技術"
+      ]
+    },
+    {
+      "id": "7e76ca03247afe26",
+      "sourceType": "news",
+      "originalLanguage": "en",
+      "translatedTitle": "Electroinks 採用陶瓷基板的無顆粒金墨水",
+      "originalTitle": "Electroninks Adopts Particle-Free Gold Ink for Ceramic Substrates",
+      "translatedSummary": "請點擊下方原文連結閱讀完整報導內容。",
+      "originalSummary": "",
+      "sourceName": "The Detroit News",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYXdoV1lUMl9QYUo5Umd0U1htQzZwb3BrdTVydnVBc3lDT0Y2THdqYktyaUpGdDNsZFBFblNtVmZjZ2ZnSmJQalFhRXRFa0phY2F3M1Z2aUJwUUotSElCT0pjaHhFSmljRDZ0YlhlMXRQWWZBSzhuWlFoRTFGcnNwVmpKOEVRUjdoUkNGaUZQeU1KbWVnOG9rODE3cFY2VVFkT3NpZHFNLUNQbnhvSlhYZW9rVldLRFl0OGRPYnpn?oc=5",
+      "doi": null,
+      "doiUrl": null,
+      "publishedAt": "2026-12-07T23:16:41+08:00",
+      "fetchedAt": "2026-12-27T19:21:59.072783+08:00",
+      "tags": [
+        "陶瓷基板技術"
+      ]
+    },
+    {
+      "id": "693e7248168f88f4",
+      "sourceType": "news",
+      "originalLanguage": "ja",
+      "translatedTitle": "日本半導體製造靜電吸盤市場：TOTO 600億日圓投資、AI半導體需求、下一代陶瓷技術擴大市場機會",
+      "originalTitle": "日本の半導体製造向け静電チャック市場：TOTOによる600億円の投資、AI半導体需要、次世代セラミック技術が市場機会を拡大",
+      "translatedSummary": "請點擊下方原文連結閱讀完整報導內容。",
+      "originalSummary": "",
+      "sourceName": "宮崎日日新聞",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fNjJBX0x2V0I5dmltTmhDeXNjbk9weVZVUEpoR3VXYlJmVHRZd2Y5dmtaTl85YmtBeEhZVnliR0RXX3R6Z1lpUE1hYlNhRGRJT3VSZTU2RU1vUm1QTWFxZFJMTmR4anA2WUJ2MW43U3QyZ0Q3YVE?oc=5",
+      "doi": null,
+      "doiUrl": null,
+      "publishedAt": "2026-12-03T16:00:00+08:00",
+      "fetchedAt": "2026-12-27T19:21:59.072783+08:00",
+      "tags": [
+        "製程陶瓷 / ESC"
+      ]
+    },
+    {
+      "id": "4d23390f464986c3",
+      "sourceType": "news",
+      "originalLanguage": "zh-TW",
+      "translatedTitle": "同欣電(6271) Q3 獲利年增近六成 光通訊與陶瓷基板 成2027成長引擎",
+      "originalTitle": "同欣電(6271) Q3 獲利年增近六成 光通訊與陶瓷基板 成2027成長引擎",
+      "translatedSummary": "請點擊下方原文連結閱讀完整報導內容。",
+      "originalSummary": "",
+      "sourceName": "LIFE 生活網",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNV0hlZXIxalpMQ1ZLWDNlbzdnZWpSNFRCSFluRkVPTk4yRE9DNG01cVhmdFYycFpCQkEza2tEckVPcldYaTlLenZvYkI0dnFQQUg1bUxzeWJPdmZJeERoWi1QZEZQdThtV0l1bk04Qms1WVMzWHhURWxpbUxyT0ZNRjlEMUNvczNWbXN6X2V6alY2Y2pOQXVPRHdyNUx0Snl1WFhES3ZjeVIwdVVwOHFiM2toSzJXMTBRVDYtYkxKa2V4RXNvalpFSk0xWmtCZ3kwd01EQmk2RVlObXlxSXpEemZaSW5wMk9ScGtGZmhNUkU3cjNKQ3JPVnJPaWVYVTNqeXh2RzFjcC0waVF1aUY4UWFFenlMQXQtSktvazNGNkc4LXRKdk82YnRzcldPaXIyOWNaUGRXdzB3UQ?oc=5",
+      "doi": null,
+      "doiUrl": null,
+      "publishedAt": "2026-12-01T16:00:00+08:00",
+      "fetchedAt": "2026-12-27T19:21:59.072783+08:00",
+      "tags": [
+        "陶瓷基板技術"
+      ]
+    },
+    {
+      "id": "6e490202a2d62b96",
+      "sourceType": "news",
+      "originalLanguage": "en",
+      "translatedTitle": "台灣APS Holdings以每股新台幣188元的價格在新興市場上市，將陶瓷基板平台推向CPO和矽光子封裝",
+      "originalTitle": "Taiwan's APS Holdings Debuts on Emerging Market Board at NT$188 per Share, Pitching Ceramic Substrate Platform Into CPO and Silicon Photonics Packaging",
+      "translatedSummary": "請點擊下方原文連結閱讀完整報導內容。",
+      "originalSummary": "",
+      "sourceName": "finance.biggo.com",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UOWtQS0ZPRlNaQUpEMndnTmV3YndkTHVmalJGYjNLeVZibVZfbVRqeFpDNWdZcE43dzhPaFBaQ2lSdHplTkhlMkYydnFPRXdYejBaOXh2c1RMbjV4OVRpZm1BTmlqNURESTlXaEFaWjV3bUFCaEE?oc=5",
+      "doi": null,
+      "doiUrl": null,
+      "publishedAt": "2026-11-16T16:00:00+08:00",
+      "fetchedAt": "2026-12-27T19:21:59.072783+08:00",
+      "tags": [
+        "先進封裝 / 散熱"
       ]
     }
   ]
