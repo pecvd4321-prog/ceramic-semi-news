@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 陶瓷基板 + 銅導線圖示 -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M30,30 L78,30 L78,78 L30,78 Z" />
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M36,36 L72,36 L72,72 L36,72 Z" />
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M43,43 L65,43 L65,65 L43,65 Z" />
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M42,20 L46,20 L46,30 L42,30 Z M52,20 L56,20 L56,30 L52,30 Z M62,20 L66,20 L66,30 L62,30 Z M42,78 L46,78 L46,88 L42,88 Z M52,78 L56,78 L56,88 L52,88 Z M62,78 L66,78 L66,88 L62,88 Z M20,42 L30,42 L30,46 L20,46 Z M20,52 L30,52 L30,56 L20,56 Z M20,62 L30,62 L30,66 L20,66 Z M78,42 L88,42 L88,46 L78,46 Z M78,52 L88,52 L88,56 L78,56 Z M78,62 L88,62 L88,66 L78,66 Z" />
+</vector>

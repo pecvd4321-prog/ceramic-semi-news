@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">陶瓷半導體新知</string>
+    <string name="notification_channel_name">每日 12:00 技術更新通知</string>
+    <string name="notification_channel_desc">每天中午 12:00 自動同步最新陶瓷基板與半導體陶瓷新聞及論文後提醒</string>
+</resources>

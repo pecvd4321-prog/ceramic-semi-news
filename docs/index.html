@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>陶瓷基板與半導體陶瓷｜每日 12:00 技術新知</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --border: #334155;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --amber: #f59e0b;
+      --green: #10b981;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      padding: 24px 16px;
+      border-bottom: 1px solid var(--border);
+      background: #0b1220;
+    }
+    .container { max-width: 900px; margin: 0 auto; padding: 0 16px; }
+    h1 { margin: 0 0 6px; font-size: 1.5rem; }
+    .meta { color: var(--muted); font-size: 0.9rem; }
+    .filters {
+      display: flex; flex-wrap: wrap; gap: 8px;
+      margin: 16px 0;
+    }
+    button.chip {
+      background: var(--card); color: var(--text);
+      border: 1px solid var(--border); border-radius: 999px;
+      padding: 6px 14px; cursor: pointer; font-size: 0.9rem;
+    }
+    button.chip.active {
+      background: var(--accent); color: #0b1220; border-color: var(--accent); font-weight: 600;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      margin-bottom: 14px;
+    }
+    .badges { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; font-size: 0.78rem; }
+    .badge { padding: 2px 8px; border-radius: 6px; font-weight: 600; }
+    .badge-news { background: rgba(56,189,248,0.18); color: var(--accent); }
+    .badge-paper { background: rgba(245,158,11,0.18); color: var(--amber); }
+    .badge-lang { background: rgba(16,185,129,0.18); color: var(--green); }
+    .badge-tag { background: #334155; color: #cbd5e1; font-weight: 400; }
+    .title { font-size: 1.12rem; font-weight: 700; margin: 6px 0; }
+    .orig-title { font-size: 0.88rem; color: var(--muted); margin-bottom: 8px; }
+    .summary { font-size: 0.95rem; color: #e2e8f0; margin-bottom: 12px; }
+    .footer {
+      border-top: 1px solid var(--border);
+      padding-top: 10px;
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px;
+      font-size: 0.85rem; color: var(--muted);
+    }
+    a.link-btn {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      word-break: break-all;
+    }
+    a.link-btn:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>陶瓷基板 × 半導體應用陶瓷｜每日 12:00 新知</h1>
+      <div class="meta" id="meta">載入中…</div>
+    </div>
+  </header>
+  <main class="container">
+    <div class="filters">
+      <button class="chip active" data-filter="all">全部</button>
+      <button class="chip" data-filter="news">產業新聞</button>
+      <button class="chip" data-filter="paper">學術論文（含 DOI）</button>
+    </div>
+    <div id="list"></div>
+  </main>
+  <script>
+    let allItems = [];
+    let currentFilter = 'all';
+
+    function langLabel(lang) {
+      if (lang === 'en') return 'EN → 繁中';
+      if (lang === 'ja') return 'JA → 繁中';
+      if (lang === 'zh-CN') return '簡 → 繁中';
+      return '繁體中文';
+    }
+
+    function render() {
+      const list = document.getElementById('list');
+      const items = allItems.filter(it => currentFilter === 'all' || it.sourceType === currentFilter);
+      if (!items.length) {
+        list.innerHTML = '<p class="meta">目前沒有符合條件的資料。</p>';
+        return;
+      }
+      list.innerHTML = items.map(it => {
+        const isPaper = it.sourceType === 'paper';
+        const refHtml = it.doi
+          ? `DOI：<a class="link-btn" href="${it.doiUrl}" target="_blank" rel="noopener">${it.doi}</a>`
+          : `原文連結：<a class="link-btn" href="${it.url}" target="_blank" rel="noopener">${it.url}</a>`;
+        return `
+          <article class="card">
+            <div class="badges">
+              <span class="badge ${isPaper ? 'badge-paper' : 'badge-news'}">${isPaper ? '學術論文' : '產業新聞'}</span>
+              <span class="badge badge-lang">${langLabel(it.originalLanguage)}</span>
+              ${(it.tags || []).map(t => `<span class="badge badge-tag">${t}</span>`).join('')}
+            </div>
+            <div class="title">${it.translatedTitle}</div>
+            ${it.originalLanguage !== 'zh-TW' ? `<div class="orig-title">原文：${it.originalTitle}</div>` : ''}
+            <div class="summary">${it.translatedSummary}</div>
+            <div class="footer">
+              <span>${it.sourceName} ・ ${(it.publishedAt || '').slice(0, 10)}</span>
+              <div>${refHtml}</div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    document.querySelectorAll('.chip').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.chip').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentFilter = btn.dataset.filter;
+        render();
+      });
+    });
+
+    fetch('./feed.json?t=' + Date.now())
+      .then(r => r.json())
+      .then(data => {
+        allItems = data.items || [];
+        document.getElementById('meta').textContent =
+          `最後更新：${data.updatedAtDisplay || data.updatedAt} ・ 共 ${allItems.length} 篇（${data.scheduleNote || ''}）`;
+        render();
+      })
+      .catch(err => {
+        document.getElementById('meta').textContent = '載入 feed.json 失敗：' + err;
+      });
+  </script>
+</body>
+</html>
