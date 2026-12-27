@@ -12,6 +12,7 @@ permissions:
 jobs:
   update-feed:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: 簽出程式碼
         uses: actions/checkout@v4

@@ -26,7 +26,6 @@ from typing import Any
 import feedparser
 import requests
 from bs4 import BeautifulSoup
-from deep_translator import GoogleTranslator
 
 logging.basicConfig(
     level=logging.INFO,
@@ -40,11 +39,13 @@ REPO_ROOT = BASE_DIR.parent
 GLOSSARY_PATH = BASE_DIR / "glossary.json"
 OUTPUT_PATH = REPO_ROOT / "docs" / "feed.json"
 
-REQUEST_TIMEOUT = 20
+REQUEST_TIMEOUT = 12
+TRANSLATE_TIMEOUT = 10
 MAX_ITEMS_TO_KEEP = 150
 RETENTION_DAYS = 45
-MAX_NEW_NEWS_PER_QUERY = 8
-MAX_NEW_PAPERS_PER_QUERY = 10
+MAX_NEW_NEWS_PER_QUERY = 5
+MAX_NEW_PAPERS_PER_QUERY = 6
+MAX_NEW_ITEMS_PER_RUN = 45
 
 USER_AGENT = (
     "CeramicSemiNewsBot/1.0 "
@@ -211,20 +212,50 @@ def apply_glossary_postprocess(text: str, glossary: dict[str, Any]) -> str:
 
 
 class FreeTranslator:
-    """免 API Key 的繁體中文翻譯器，帶專有名詞保護與重試機制。"""
+    """免 API Key 的高速繁體中文翻譯器（具備逾時保護、專有名詞保護與備援端點）。"""
 
-    def __init__(self, glossary: dict[str, Any]) -> None:
+    def __init__(self, glossary: dict[str, Any], session: requests.Session) -> None:
         self.glossary = glossary
+        self.session = session
         self.protected_acronyms: list[str] = glossary.get("protected_acronyms", [])
         self._cache: dict[tuple[str, str], str] = {}
+
+    def _translate_via_google_gtx(self, text: str, src: str) -> str:
+        resp = self.session.get(
+            "https://translate.googleapis.com/translate_a/single",
+            params={
+                "client": "gtx",
+                "sl": src,
+                "tl": "zh-TW",
+                "dt": "t",
+                "q": text,
+            },
+            timeout=TRANSLATE_TIMEOUT,
+        )
+        resp.raise_for_status()
+        data = resp.json()
+        if isinstance(data, list) and data and isinstance(data[0], list):
+            parts = [seg[0] for seg in data[0] if isinstance(seg, list) and seg and seg[0]]
+            return "".join(parts).strip()
+        return ""
+
+    def _translate_via_mymemory(self, text: str, src: str) -> str:
+        lang_src = "en" if src == "auto" else src
+        resp = self.session.get(
+            "https://api.mymemory.translated.net/get",
+            params={"q": text[:450], "langpair": f"{lang_src}|zh-TW"},
+            timeout=TRANSLATE_TIMEOUT,
+        )
+        resp.raise_for_status()
+        data = resp.json()
+        return ((data.get("responseData") or {}).get("translatedText") or "").strip()
 
     def translate_to_zh_tw(self, text: str, source_lang: str) -> str:
         text = text.strip()
         if not text:
             return ""
 
-        # 過長摘要截斷避免免費端點超限
-        clipped = text[:1600]
+        clipped = text[:1200]
         if source_lang == "zh-TW":
             return apply_glossary_postprocess(clipped, self.glossary)
 
@@ -244,26 +275,31 @@ class FreeTranslator:
 
         src = "auto" if source_lang not in ("en", "ja", "zh-CN") else source_lang
         translated = ""
-        for attempt in range(3):
+        for attempt in range(2):
             try:
-                translated = GoogleTranslator(source=src, target="zh-TW").translate(protected_text)
+                translated = self._translate_via_google_gtx(protected_text, src)
                 if translated:
                     break
             except Exception as exc:
-                logger.warning("翻譯失敗 (attempt %d/3, lang=%s): %s", attempt + 1, src, exc)
-                time.sleep(1.5 * (attempt + 1))
+                logger.warning("Google 免費翻譯失敗 (attempt %d/2, lang=%s): %s", attempt + 1, src, exc)
+                time.sleep(1.0)
+
+        if not translated:
+            try:
+                translated = self._translate_via_mymemory(protected_text, src)
+            except Exception as exc:
+                logger.warning("MyMemory 備援翻譯失敗 (lang=%s): %s", src, exc)
 
         if not translated:
             translated = clipped
 
         for token, acronym in placeholder_map.items():
             translated = translated.replace(token, acronym)
-            # 某些情況翻譯器會在佔位符前後加空白或改變大小寫
             translated = re.sub(re.escape(token), acronym, translated, flags=re.IGNORECASE)
 
         translated = apply_glossary_postprocess(translated, self.glossary)
         self._cache[cache_key] = translated
-        time.sleep(0.25)  # 友善限速
+        time.sleep(0.15)
         return translated
 
 
@@ -522,16 +558,25 @@ def load_existing_feed() -> dict[str, dict[str, Any]]:
 def main() -> None:
     now = datetime.now(TAIPEI_TZ)
     glossary = load_glossary()
-    translator = FreeTranslator(glossary)
     existing_map = load_existing_feed()
 
     session = requests.Session()
     session.headers.update({"User-Agent": USER_AGENT})
+    translator = FreeTranslator(glossary, session)
 
+    news_candidates = fetch_google_news(session)
+    paper_candidates = fetch_openalex_papers(session) + fetch_crossref_papers(session)
+
+    # 讓新聞與學術論文（含 DOI）各依時間排序並均衡穿插，避免單一來源佔滿額度
+    news_candidates.sort(key=lambda x: parse_iso_date(x.get("publishedAt")), reverse=True)
+    paper_candidates.sort(key=lambda x: parse_iso_date(x.get("publishedAt")), reverse=True)
     candidates: list[dict[str, Any]] = []
-    candidates.extend(fetch_google_news(session))
-    candidates.extend(fetch_openalex_papers(session))
-    candidates.extend(fetch_crossref_papers(session))
+    max_len = max(len(news_candidates), len(paper_candidates))
+    for i in range(max_len):
+        if i < len(news_candidates):
+            candidates.append(news_candidates[i])
+        if i < len(paper_candidates):
+            candidates.append(paper_candidates[i])
 
     seen_titles: set[str] = {
         re.sub(r"\W+", "", (v.get("originalTitle") or "").lower())
@@ -540,6 +585,8 @@ def main() -> None:
     new_count = 0
 
     for raw in candidates:
+        if new_count >= MAX_NEW_ITEMS_PER_RUN:
+            break
         item_id = make_item_id(raw.get("doi"), raw["url"], raw["originalTitle"])
         title_fp = re.sub(r"\W+", "", raw["originalTitle"].lower())
 
