@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T12:51:33.757084+08:00",
-  "updatedAtDisplay": "2026-12-28 12:51 (UTC+8)",
+  "updatedAt": "2026-12-29T13:38:41.007688+08:00",
+  "updatedAtDisplay": "2026-12-29 13:38 (UTC+8)",
   "scheduleNote": "每日台灣時間 12:00 自動更新",
-  "totalCount": 13,
-  "newAddedCount": 35,
+  "totalCount": 12,
+  "newAddedCount": 33,
   "items": [
     {
       "id": "d08c33fb1548871d",
@@ -220,24 +220,6 @@
       "fetchedAt": "2026-12-27T19:21:59.072783+08:00",
       "tags": [
         "先進封裝 / 散熱"
-      ]
-    },
-    {
-      "id": "1ed01e598f1d98e9",
-      "sourceType": "news",
-      "originalLanguage": "ja",
-      "translatedTitle": "2032年半導體裝置陶瓷靜電吸盤市場規模將達2.6632億美元，日本供應鏈為焦點",
-      "originalTitle": "半導体装置用セラミック静電チャック市場、2032年2億6,632万米ドルへ 日本の供給網が焦点",
-      "translatedSummary": "請點擊下方原文連結閱讀完整報導內容。",
-      "originalSummary": "",
-      "sourceName": "Newscast.jp",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5KcU5xaDhIcldYeFkyNWdjZlh5V25VZDZpWnY4dXo3c3RQeEZNYnlWTkJneXNLNkoxMXJmS0F4RC1rbGlUTHlZ?oc=5",
-      "doi": null,
-      "doiUrl": null,
-      "publishedAt": "2026-11-13T16:00:00+08:00",
-      "fetchedAt": "2026-12-28T12:51:33.757084+08:00",
-      "tags": [
-        "製程陶瓷 / ESC"
       ]
     }
   ]
