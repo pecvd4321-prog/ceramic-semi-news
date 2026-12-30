@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T13:38:41.007688+08:00",
-  "updatedAtDisplay": "2026-12-29 13:38 (UTC+8)",
+  "updatedAt": "2026-12-30T12:40:59.902331+08:00",
+  "updatedAtDisplay": "2026-12-30 12:40 (UTC+8)",
   "scheduleNote": "每日台灣時間 12:00 自動更新",
-  "totalCount": 12,
-  "newAddedCount": 33,
+  "totalCount": 13,
+  "newAddedCount": 32,
   "items": [
     {
       "id": "d08c33fb1548871d",
@@ -58,6 +58,24 @@
       "fetchedAt": "2026-12-27T19:21:59.072783+08:00",
       "tags": [
         "Si3N4 氮化矽"
+      ]
+    },
+    {
+      "id": "474b2c548f505680",
+      "sourceType": "news",
+      "originalLanguage": "en",
+      "translatedTitle": "半導體資本支出和 EV 電池煅燒至 2035 年支持莫來石耐火陶瓷窯爐襯粉市場成長 - 新聞和統計",
+      "originalTitle": "Mullite Refractory Ceramic Kiln Lining Powders Market Growth Supported by Semiconductor Capex and EV Battery Calcination to 2035 - News and Statistics",
+      "translatedSummary": "請點擊下方原文連結閱讀完整報導內容。",
+      "originalSummary": "",
+      "sourceName": "IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSm5zMGZEdi1SU2VKNVdKTElPQ0VZWGlmVDlPOWN5NWpSVWNjdENIdXRrRUt6RlBSa1FBRTFLbkhXT3JXZ2huN3VOSlJZUGRIZkhYeHU2b1BvWUdrT0prZnRWZG1ldlB6S2Z3bnZSSi1zUE90M1BvWkFoNDhTRDVIY1pQSjVIMmZpc0pfSFVYdVktTmo2NFB6cnMtaUpsZklLV01vMXV5czdXNHF1ald0d2RuazQyX1hudVZKZ1NaMng2cXV4NHkyX2NRdVh0REZlYVdQWDhlazdQaDN1aUdkTUlkNHFKV196UENaYTFWNWNxdEN4N3N3?oc=5",
+      "doi": null,
+      "doiUrl": null,
+      "publishedAt": "2026-12-30T11:01:18+08:00",
+      "fetchedAt": "2026-12-30T12:40:59.902331+08:00",
+      "tags": [
+        "陶瓷基板技術"
       ]
     },
     {
