@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T12:40:14.053925+08:00",
-  "updatedAtDisplay": "2026-12-31 12:40 (UTC+8)",
+  "updatedAt": "2027-01-01T12:43:55.805824+08:00",
+  "updatedAtDisplay": "2027-01-01 12:43 (UTC+8)",
   "scheduleNote": "每日台灣時間 12:00 自動更新",
-  "totalCount": 13,
-  "newAddedCount": 34,
+  "totalCount": 12,
+  "newAddedCount": 36,
   "items": [
     {
       "id": "d08c33fb1548871d",
@@ -220,24 +220,6 @@
       "fetchedAt": "2026-12-27T19:21:59.072783+08:00",
       "tags": [
         "陶瓷基板技術"
-      ]
-    },
-    {
-      "id": "6e490202a2d62b96",
-      "sourceType": "news",
-      "originalLanguage": "en",
-      "translatedTitle": "台灣APS Holdings以每股新台幣188元的價格在新興市場上市，將陶瓷基板平台推向CPO和矽光子封裝",
-      "originalTitle": "Taiwan's APS Holdings Debuts on Emerging Market Board at NT$188 per Share, Pitching Ceramic Substrate Platform Into CPO and Silicon Photonics Packaging",
-      "translatedSummary": "請點擊下方原文連結閱讀完整報導內容。",
-      "originalSummary": "",
-      "sourceName": "finance.biggo.com",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UOWtQS0ZPRlNaQUpEMndnTmV3YndkTHVmalJGYjNLeVZibVZfbVRqeFpDNWdZcE43dzhPaFBaQ2lSdHplTkhlMkYydnFPRXdYejBaOXh2c1RMbjV4OVRpZm1BTmlqNURESTlXaEFaWjV3bUFCaEE?oc=5",
-      "doi": null,
-      "doiUrl": null,
-      "publishedAt": "2026-11-16T16:00:00+08:00",
-      "fetchedAt": "2026-12-27T19:21:59.072783+08:00",
-      "tags": [
-        "先進封裝 / 散熱"
       ]
     }
   ]
