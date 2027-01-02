@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T12:43:55.805824+08:00",
-  "updatedAtDisplay": "2027-01-01 12:43 (UTC+8)",
+  "updatedAt": "2027-01-02T12:30:31.159237+08:00",
+  "updatedAtDisplay": "2027-01-02 12:30 (UTC+8)",
   "scheduleNote": "每日台灣時間 12:00 自動更新",
-  "totalCount": 12,
-  "newAddedCount": 36,
+  "totalCount": 14,
+  "newAddedCount": 38,
   "items": [
     {
       "id": "d08c33fb1548871d",
@@ -151,6 +151,24 @@
       ]
     },
     {
+      "id": "67b054001bab48bb",
+      "sourceType": "news",
+      "originalLanguage": "ja",
+      "translatedTitle": "陶瓷包裝市場規模、份額和趨勢|報告 [2034]",
+      "originalTitle": "セラミックパッケージの市場規模、シェア、動向 |レポート [2034]",
+      "translatedSummary": "請點擊下方原文連結閱讀完整報導內容。",
+      "originalSummary": "",
+      "sourceName": "Fortune Business Insights",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMWQtYmk3M3JCd0dNX29haV9RcmlOaW15c3M4Q2JiNzJfdXJ6eVBpclhFdWl4Qnp5M0FTamE5cElKTVcyeUNOZHV5d1pSMGg5ZllyN0djM0RpZXZkTFVrLVZxM2k2V1FCR2d6Y2dBMTY3RW5iWlU0N0Znc1dNVElJY19HMjZVaTE5Y2s4aXFJRS1teVNHd3I5SWhIcWhnUEhvM1ljYWhZbGVRNnY2Uldpcy1YSHhfSWJKbGx2dVVWMXFXNzUzeTJ3OGpEZGpaUnNpQWtJNXAyR1NfSWhsTTEzY1pzZUo2UElzS3YzbldaTQ?oc=5",
+      "doi": null,
+      "doiUrl": null,
+      "publishedAt": "2026-12-14T16:00:00+08:00",
+      "fetchedAt": "2027-01-02T12:30:31.159237+08:00",
+      "tags": [
+        "先進封裝 / 散熱"
+      ]
+    },
+    {
       "id": "e93827e8f5e3770d",
       "sourceType": "news",
       "originalLanguage": "en",
@@ -220,6 +238,25 @@
       "fetchedAt": "2026-12-27T19:21:59.072783+08:00",
       "tags": [
         "陶瓷基板技術"
+      ]
+    },
+    {
+      "id": "c625f7dbc5eb2fd4",
+      "sourceType": "paper",
+      "originalLanguage": "en",
+      "translatedTitle": "新型邊界幾何形狀對電力電子元件直接鍵結銅基板翹曲的影響",
+      "originalTitle": "Effect of Novel Border Geometries on the Warpage of Direct Bonded Copper Substrates for Power Electronics",
+      "translatedSummary": "銅與陶瓷的分層是電力電子裝置中直接鍵結銅 (DBC) 基板的主要故障模式。它是由銅和陶瓷之間的熱膨脹係數 (CTE) 不匹配產生的應力所驅動的。這項工作檢查了焊盤周圍銅上的凹入（拉脹）邊界幾何形狀是否可以減少這種應力和相關的翹曲。使用線彈性 ANSYS 熱機械模擬在 -40 和 125 °C 下對氧化鋁 DBC 基板（203 μm 銅、635 μm Al2O3）上的六種焊盤幾何形狀進行比較：一個隔離焊盤、一個單一化焊盤、兩個非埃文斯式凹入邊界和兩個非正方形凹入邊界和兩個非正方形邊界（三角形和兩個非正方形）。單一化焊盤的模擬翹曲減少量最大（63.4%），但應力減少量最小（9.42%）。相對於隔離焊盤，大埃文斯邊界將模擬翹曲減少了 42.93%，最大 von Mises 應力減少了 49.21%，應力優勢高於不可重入邊界所遵循的趨勢。 DBC 具有和不具有大埃文斯邊界的樣品，具有從 1.08 到 4.76 的六個焊盤縱橫比，然後在 -40 到 125 °C 之間循環 851 次，並進行 delam",
+      "originalSummary": "Delamination of the copper from the ceramic is a dominant failure mode of direct bonded copper (DBC) substrates in power electronics. It is driven by the stress that arises from the mismatch in the coefficient of thermal expansion (CTE) between the copper and the ceramic. This work examines whether re-entrant (auxetic) border geometries patterned into the copper around a pad can reduce this stress and the associated warpage. Six pad geometries on an alumina DBC substrate (203 μm copper, 635 μm Al2O3) were compared using linear-elastic ANSYS thermomechanical simulations at −40 and 125 °C: an isolated pad, a singulated pad, two Evans-style re-entrant borders and two non-re-entrant borders (triangle and square). The singulated pad gave the largest simulated warpage reduction (63.4%) but the smallest stress reduction (9.42%). The large Evans border reduced the simulated warpage by 42.93% and the maximum von Mises stress by 49.21% relative to the isolated pad, a stress benefit above the trend followed by the non-re-entrant borders. DBC samples with and without the large Evans border, at six pad aspect ratios from 1.08 to 4.76, were then cycled 851 times between −40 and 125 °C, and delamination was monitored through the capacitance between the copper layers. At every aspect ratio, samples with Evans borders lost capacitance more slowly than plain-pad controls, with reductions in degr",
+      "sourceName": "Applied Sciences",
+      "url": "https://doi.org/10.3390/app162311591",
+      "doi": "10.3390/app162311591",
+      "doiUrl": "https://doi.org/10.3390/app162311591",
+      "publishedAt": "2026-11-23T12:00:00+08:00",
+      "fetchedAt": "2027-01-02T12:30:31.159237+08:00",
+      "tags": [
+        "Al2O3 / ZTA",
+        "AMB / DBC / DPC"
       ]
     }
   ]
